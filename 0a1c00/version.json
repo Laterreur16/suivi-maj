@@ -1,11 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "1.63",
+  "versionCode": 65,
+  "versionName": "1.64",
   "apk": "suivi-affaires.apk",
-  "sha256": "b0a8618817f3111cabf1bae12b161f79b51ba57385b01769bd71e2d0a663f441",
+  "sha256": "a308b79107eaa09aac7092e45b66f42e731988bc8e88f2c9c183f59c29014424",
   "notes": [
-    "Nouveau design : les 3 affaires du bandeau « Affaires récentes » ne sont plus répétées dans les mois en dessous (comme avant la 1.62).",
-    "Nouveau design : les filtres Toutes / En cours / Terminées n'affichent plus le nombre d'affaires (comme avant).",
-    "Cadence sous l'objectif : de nouveau « Act. » en rouge avec le petit chrono (comme avant), « Moy. » en vert quand l'objectif est atteint."
+    "Affaires récentes et liste (Nouveau design) : la photo reprend le zoom choisi pour l'icône de l'affaire, on voit mieux la pièce.",
+    "Fiche : touche n'importe où dans la partie gauche de la cadence (jauge, « Objectif », texte) pour ouvrir une fenêtre et taper l'objectif."
   ]
 }
